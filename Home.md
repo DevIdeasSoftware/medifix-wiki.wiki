@@ -1,5 +1,4 @@
-# Welcome to the medifix-wiki wiki!
-> 
-***
+# Codigos de respuesta.
+## A continuación, listado de codigos de respuesta relacionados a api medifix.
 
 ***
